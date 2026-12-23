@@ -1,0 +1,6 @@
+{
+  "project": "CodeAlpha_CreditScoring",
+  "model_artifact": "models/model.pkl",
+  "status": "ready_to_train_or_upload",
+  "disclaimer": "Educational ML demonstration only; not a lending or financial decision."
+}
